@@ -31,10 +31,10 @@
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Vue Fes Japan 2026に行ってきました](https://kostum.hatenablog.jp/entry/2026/10/26/000000)
 - [JSConf JP 2025に行ってきました](https://kostum.hatenablog.jp/entry/2025/12/04/234443)
 - [Vue Fes Japan 2025に行ってきました](https://kostum.hatenablog.jp/entry/2025/10/25/235416)
 - [自宅NASサーバーの構築方法](https://kostum.hatenablog.jp/entry/2025/07/01/225955)
-- [JSConf JP 2024に参加してきました。](https://kostum.hatenablog.jp/entry/2024/11/25/100000)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
