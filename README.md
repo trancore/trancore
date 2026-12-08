@@ -31,10 +31,10 @@
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Ladybird のソースで学ぶブラウザ 第1章｜Ladybird のアーキテクチャとページ表示](https://kostum.hatenablog.jp/entry/2026/12/08/000000)
 - [Ladybird のソースで学ぶ、HTML から画面表示まで｜連載目次](https://kostum.hatenablog.jp/entry/2026/12/07/000000)
 - [Vue Fes Japan 2026に行ってきました](https://kostum.hatenablog.jp/entry/2026/10/26/000000)
 - [JSConf JP 2025に行ってきました](https://kostum.hatenablog.jp/entry/2025/12/04/234443)
-- [Vue Fes Japan 2025に行ってきました](https://kostum.hatenablog.jp/entry/2025/10/25/235416)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
