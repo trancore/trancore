@@ -31,10 +31,10 @@
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Ladybird のソースで学ぶブラウザ 第6章｜JavaScript で変更した直後に寸法を読む](https://kostum.hatenablog.jp/entry/2026/12/13/000000)
 - [Ladybird のソースで学ぶブラウザ 第5章｜描画命令からピクセルへ](https://kostum.hatenablog.jp/entry/2026/12/12/000000)
 - [Ladybird のソースで学ぶブラウザ 第4章｜DOM からレイアウトへ](https://kostum.hatenablog.jp/entry/2026/12/11/000000)
 - [Ladybird のソースで学ぶブラウザ 第3章｜CSS の適用ルールを決める](https://kostum.hatenablog.jp/entry/2026/12/10/000000)
-- [Ladybird のソースで学ぶブラウザ 第2章｜HTML から DOM へ](https://kostum.hatenablog.jp/entry/2026/12/09/000000)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
